@@ -1,7 +1,30 @@
 {
   "name": "dsh-my-toutiao",
   "version": "1.1.1",
-  "description": "myTouTiao: sign in to Toutiao, fetch live recommendations, read original stories, and tune entry, image sizes, image visibility and refresh behavior in a settings page.",
+  "description": "myTouTiao: sign in to Toutiao, browse live recommendations, read original articles and videos, zoom images, read and reply to comments, and stream interpretations with the DSH default model; settings cover entry placement, content filters, images, typography and refresh.",
+  "keywords": [
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "toutiao",
+    "news",
+    "feed",
+    "reader",
+    "comments",
+    "video",
+    "lightbox"
+  ],
+  "license": "MIT",
+  "author": "makooo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mako-o-o/dsh-my-toutiao.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mako-o-o/dsh-my-toutiao/issues"
+  },
+  "homepage": "https://github.com/mako-o-o/dsh-my-toutiao#readme",
   "type": "module",
   "main": "host/index.js",
   "icon": "./icon.svg",
@@ -16,11 +39,19 @@
     "host",
     "client.js",
     "locale",
-    "docs",
+    "docs/DETAIL.md",
+    "docs/DETAIL.en.md",
+    "docs/screenshots",
+    "screenshots.json",
     "icon.svg",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test tests/test-core.mjs tests/test-routes.mjs tests/test-client.mjs"

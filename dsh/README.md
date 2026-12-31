@@ -6,6 +6,8 @@
 
 当前版本：`1.1.1`
 
+npm：<https://www.npmjs.com/package/dsh-my-toutiao>
+
 ## 截图
 
 > 截图只保留插件工作台区域，已裁掉 DSH 的插件菜单、会话栏和应用标题栏；右上角账号头像已做遮挡处理。
@@ -39,7 +41,13 @@
 
 ## 安装
 
-要求 DSH `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=22.19`。在 DSH 的插件管理中把本目录（`dsh-my-toutiao/dsh`）作为本地 bundle 安装即可。安装后左侧插件菜单会出现 **myTouTiao**，主面板 key 为 `toutiao`。
+要求 DSH `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=22.19`。已发布为 npm 包 `dsh-my-toutiao`，可在 DSH 的插件管理中安装，或运行：
+
+```bash
+dsh plugin --profile desktop add dsh-my-toutiao
+```
+
+刚发布不足 24 小时时，可在包名后加 `@版本号` 指定版本。本地开发也可以把本目录（`dsh-my-toutiao/dsh`）作为本地 bundle 安装。安装后左侧插件菜单会出现 **myTouTiao**，主面板 key 为 `toutiao`。
 
 浏览器登录需要本机安装 Chrome 或 Edge；也可以用环境变量 `TOUTIAO_LOGIN_BROWSER` 指定浏览器可执行文件。DSH 数据目录默认是 `~/.dsh`，可用 `DSH_HOME` 覆盖；账号 Cookie 保存在 `~/.dsh/my-toutiao/account.json`。
 
