@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Logs and local test output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+.nyc_output/
+
+# Local runtime data and secrets
+.dsh/
+account.json
+login-browser-*/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temporary artifacts
+*.tmp
+*.tgz
+
+# Local-only development notes (kept in the workspace, not published)
+task_plan.md
+findings.md
+progress.md
+dsh/docs/VERIFICATION.md

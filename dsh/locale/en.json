@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "myTouTiao",
+    "description": "Sign in to Toutiao through the official site, save the full cookie jar, fetch live recommendations with covers, and read the original story in the left Agent workbench with optional DSH default-model notes.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

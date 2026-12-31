@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "myTouTiao",
+    "description": "在 DSH 里打开今日头条官网登录并保存完整 Cookie，拉取实时推荐；右侧新闻列表带封面，左侧 Agent 工作台点击新闻即可阅读原文并用 DSH 默认模型解读。",
+    "detail": "docs/DETAIL.md"
+  }
+}
